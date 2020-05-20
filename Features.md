@@ -77,7 +77,28 @@
  * quick jump to file under cursor
 
 
-### Work in progress
+## Forward Search
+
+Forward search allows you to jump from a certain position in your tex project to the corresponding position in the dvi, ps, or pdf file.
+
+### Set up document viewer
+Several modern document viewers support the forward search, e.g.:
+ * okular
+ * kdvi
+ * Skim
+ * xdvi
+
+If you are using one of these viewers, you can set up the forwards search in the JLatexEditor by choosing one of the viewers under _Settings -> Forward Search_.
+For other viewers you have to specify the viewer command in the global.properties.  Thereto select _Settings -> Global Settings_ and search for _forward\ search.viewer_.  Here you can specify the command to open your favorite document viewer at a certain position.  Use
+ * _%file_ to refer to the file name of the master tex file without extension (e.g. use _%file.pdf_ to specify the generated pdf file)
+ * _%texfile_ to refer to the tex file you are currently working in
+ * _%line_ to refer to the line number in the currently open tex file
+
+### Use the forward search 
+The default shortcut for initiating the forward search is `control+shift+F`, but you can change the shortcut in the global.settings.
+
+
+## Work in progress
 
 * multi-language support (partially available) 
 * for more features and fixed coming soon, see [the list of ​open tickets for milestone 0.3 ](https://web.archive.org/web/20161029221958/https://jle.cc/trac/JLatexEditor/query?status=assigned&status=new&status=accepted&status=reopened&group=status&milestone=0.3)

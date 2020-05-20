@@ -16,7 +16,7 @@ JLatexEditor has several default shortcuts implemented for the user convenience 
    * directories and files after `\include{}`, `\input{}`, `\includegraphics{}`, and `\bibliography{}`
    * words
    * entries in BibTeX files
- * expansion of [wiki:LiveTemplates live templates] (`tab` after template name)
+ * expansion of [Live Templates](https://github.com/JLatexEditor/JLatexEditor/wiki/Live-templates) (`tab` after template name)
  * quick help for LaTeX commands (`control+q` on a LaTeX command)
  * quick jump to element definition under cursor (`control+b`) (works with file names, labels, user defined commands, and bibtex key)
  * correction of misspellings (`alt+enter`)

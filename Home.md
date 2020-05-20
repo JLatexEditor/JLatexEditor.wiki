@@ -2,8 +2,10 @@
 
 JLatexEditor is a cross-platform open source LaTeX editor. The editor is in constant development. It is well-tested on Linux and Mac OS X, but has to be considered pre-alpha version, and only for experimental use for Windows.
 
+The set of useful shortcuts to write LaTeX in JLatexEditor faster can be configured via the `Settings` menu. 
+
 ## Default Shortcuts
-JLatexEditor has several useful shortcuts implemented for the user convenience that are not visible in the menu. Here is the list of them:
+JLatexEditor has several default shortcuts implemented for the user convenience that are not visible in the menu. Here is the list of them:
 
  * set the main document by **double clicking** (left mouse button) on the tab
  * completion (`control+space`) of

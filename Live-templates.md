@@ -1,4 +1,4 @@
-## Live Template 
+## Live Templates
 
 Live templates are abbreviation for recurring (and probably annoying) LaTeX code.  They can be expanded by typing the template name and pressing `tab`.
 

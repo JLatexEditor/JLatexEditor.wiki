@@ -1,6 +1,0 @@
-
-== Comparison on Wikipedia ==
- * [http://en.wikipedia.org/wiki/JLatexEditor Wikipedia article about the JLatexEditor]
-
-== JLatexEditor on Twitter ==
- Follow us on [[Image(assests/img/twitter-logo.png,link=http://twitter.com/latexeditor)]] [http://twitter.com/latexeditor Twiter @latexeditor]

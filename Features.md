@@ -59,10 +59,10 @@
    * LaTeX commands
    * bibtex entries after `\cite{}`
    * labels after `\ref{}`
-   * directories and files after {{{\include{}}} and {{{\input{}}}
+   * directories and files after `\include{}` and `\input{}`
    * words
      ![JLE cite feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/JLatexEditor_Cite.gif)
- * command templates and user defined [wiki:LiveTemplates live templates]
+ * command templates and user defined [Live Templates](wiki:LiveTemplates]
  * quick help for LaTeX commands
  * LaTeX compiler integration
    * separate lists for errors, warnings, overfilled hboxes

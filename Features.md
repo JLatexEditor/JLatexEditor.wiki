@@ -80,4 +80,4 @@
 ### Work in progress
 
 * multi-language support (partially available) 
-* [for more features and fixed coming soon see the list of ​open tickets for milestone 0.3 ](https://web.archive.org/web/20161029221958/https://jle.cc/trac/JLatexEditor/query?status=assigned&status=new&status=accepted&status=reopened&group=status&milestone=0.3)
+* for more features and fixed coming soon, see [the list of ​open tickets for milestone 0.3 ](https://web.archive.org/web/20161029221958/https://jle.cc/trac/JLatexEditor/query?status=assigned&status=new&status=accepted&status=reopened&group=status&milestone=0.3)

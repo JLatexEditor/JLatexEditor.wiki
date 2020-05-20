@@ -5,4 +5,4 @@
 ## JLatexEditor on Twitter
 ![Twitter logo](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/img/twitter-logo.png)
 
- Follow us on [Twiter @latexeditor](http://twitter.com/latexeditor)
+ Follow us on [Twitter @latexeditor](http://twitter.com/latexeditor)

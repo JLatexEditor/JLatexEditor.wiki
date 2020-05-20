@@ -62,7 +62,7 @@
    * directories and files after `\include{}` and `\input{}`
    * words
      ![JLE cite feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/JLatexEditor_Cite.gif)
- * command templates and user defined [Live Templates](https://github.com/JLatexEditor/JLatexEditor/wiki/External-links]
+ * command templates and user defined [Live Templates](https://github.com/JLatexEditor/JLatexEditor/wiki/Live-templates)
  * quick help for LaTeX commands
  * LaTeX compiler integration
    * separate lists for errors, warnings, overfilled hboxes

@@ -24,7 +24,7 @@
     + command extraction: allows you to create a macro from existing LaTeX code
     + renaming of commands, labels, environments, and bibtex entries
     + realignment of table columns 
-* forward search and inverse search
+* [forward search](#fwd_search) and [inverse search](#inv_search)fscreen
 * command templates and user defined live templates
 * quick help for LaTeX commands
 * LaTeX compiler integration
@@ -46,9 +46,11 @@
 
 ![Tree magic feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/tree.png)
 
-* features by screenshots (described below).
+* [features by screenshots](#fscreen).
 
+<a name="fscreen"></a>
 ## Features by screenshots 
+
 
  * syntax highlighting:
    * user configurable highlighting of latex commands
@@ -76,8 +78,8 @@
  * show document structure and allow quick jump to sections
  * quick jump to file under cursor
 
-
-## Forward Search
+<a name="fwd_search"></a>
+## Forward Search 
 
 Forward search allows you to jump from a certain position in your tex project to the corresponding position in the dvi, ps, or pdf file.
 
@@ -96,6 +98,9 @@ For other viewers you have to specify the viewer command in the global.propertie
 
 ### Use the forward search 
 The default shortcut for initiating the forward search is `control+shift+F`, but you can change the shortcut in the global.settings.
+
+
+<a name="inv_search"></a>
 
 
 ## Work in progress

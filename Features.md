@@ -48,7 +48,7 @@
 
 * features by screenshots (described below).
 
-### Features by screenshots 
+## Features by screenshots 
 
  * syntax highlighting:
    * user configurable highlighting of latex commands

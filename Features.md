@@ -44,17 +44,16 @@
 * support for scripting (Haskell) within latex documents (svn version)
 * tree magic helps to create beautiful tikz trees within seconds (svn version) 
 
-![Tree magic feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/img/tree.png)
+![Tree magic feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/tree.png)
 
-* features by screenshots 
+* features by screenshots (described below).
 
 ### Features by screenshots 
 
  * syntax highlighting:
    * user configurable highlighting of latex commands
    * fast bracket identification (including highlighting of nested brackets)
-
-    ![Nested brackets feature](assets/features/JLatexEditor_NestedBrackets.png)
+ ![Nested brackets feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/JLatexEditor_NestedBrackets.png)
  * live spell checker (aspell and hunspell integration)
  * completion of
    * LaTeX commands
@@ -62,8 +61,7 @@
    * labels after `\ref{}`
    * directories and files after {{{\include{}}} and {{{\input{}}}
    * words
-
-     [[Image(http://common.jle.cc/features/JLatexEditor_Cite.gif)]]
+     ![JLE cite feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/JLatexEditor_Cite.gif)
  * command templates and user defined [wiki:LiveTemplates live templates]
  * quick help for LaTeX commands
  * LaTeX compiler integration
@@ -74,8 +72,7 @@
  * version control
    * svn integration
    * local version history (see what you have changed in the last minutes, hours, and days)
-
-     [[Image(http://common.jle.cc/features/JLatexEditor_SvnUp.gif)]]
+     ![JLE svn up](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/features/JLatexEditor_SvnUp.gif)
  * show document structure and allow quick jump to sections
  * quick jump to file under cursor
 

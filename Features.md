@@ -1,4 +1,4 @@
-## Features
+## Current Features
 
 * syntax highlighting:
     + red marking of undefined labels in `\ref`, non-existing .bib entries in `\cite`, and non-existing files in `\input`, ...

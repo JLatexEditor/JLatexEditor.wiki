@@ -2,8 +2,8 @@
 
 JLatexEditor is a cross-platform open source LaTeX editor. The editor is in constant development. It is well-tested on Linux and Mac OS X, but has to be considered pre-alpha version, and only for experimental use for Windows.
 
-## Useful Shortcuts
-JLatexEditor has several useful shortcuts implemented for the user convenience that are not visible in the menu. Here ia the list of them:
+## Default Shortcuts
+JLatexEditor has several useful shortcuts implemented for the user convenience that are not visible in the menu. Here is the list of them:
 
  * set the main document by **double clicking** (left mouse button) on the tab
  * completion (`control+space`) of
@@ -23,3 +23,4 @@ JLatexEditor has several useful shortcuts implemented for the user convenience t
  * switch to previous / next tab (`alt+left` / `alt+right`)
  * go to previous / next differences in a diff view (`alt+up` / `alt+down`)
 
+Other shortcuts can be configured via the Settings menu. 

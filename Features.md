@@ -47,3 +47,9 @@
 ![Tree magic feature](https://github.com/JLatexEditor/JLatexEditor/blob/wiki/assets/img/tree.png)
 
 * features by screenshots 
+
+
+### Work in progress
+
+* multi-language support (partially available) 
+* for more features and fixed coming soon see the list of ​open tickets for milestone 0.3 

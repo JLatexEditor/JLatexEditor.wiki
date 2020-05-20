@@ -24,5 +24,3 @@ JLatexEditor has several default shortcuts implemented for the user convenience 
  * (un)indent code (`tab` / `shift+tab`)
  * switch to previous / next tab (`alt+left` / `alt+right`)
  * go to previous / next differences in a diff view (`alt+up` / `alt+down`)
-
-Other shortcuts can be configured via the Settings menu. 

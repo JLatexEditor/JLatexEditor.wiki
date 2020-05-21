@@ -1,5 +1,6 @@
 ## Current Features
 
+The list of current features includes:
 * syntax highlighting:
     + red marking of undefined labels in `\ref`, non-existing .bib entries in `\cite`, and non-existing files in `\input`, ...
     + yellow marking of unused labels in `\label`
@@ -24,7 +25,7 @@
     + command extraction: allows you to create a macro from existing LaTeX code
     + renaming of commands, labels, environments, and bibtex entries
     + realignment of table columns 
-* [forward search](#fwd_search) and [inverse search](#inv_search)fscreen
+* [forward search](#fwd_search) and [inverse search](#inv_search)
 * command templates and user defined live templates
 * quick help for LaTeX commands
 * LaTeX compiler integration
